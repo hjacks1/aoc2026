@@ -20,7 +20,10 @@ def _sort_counts(unique_ids, id_counts):
     return unique_ids, id_counts
 
 if __name__ == "__main__":
+    #part 1
     ids = read_file_to_list("input1.txt", int)
     uniques, counts = _sort_counts(*_get_id_counts(ids))
     print(uniques[0]*uniques[1]*uniques[2])
+    #part 2
+    print(uniques[-1]*uniques[-2]*uniques[-3])
 
