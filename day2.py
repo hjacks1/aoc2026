@@ -25,12 +25,11 @@ def _part_1_solution(instruction):
     print(index)
 
 def _part_2_solution(instruction):
-    colour_counts = [instruction.count(colour) for colour in ["r", "v", "b", "g", "y", "o"]]
+    colour_counts = [instruction.count(colour) for colour in "rvbgyo"]
     #strip trailing zeros
     while colour_counts and colour_counts[-1] == 0:
         del colour_counts[-1]
     no_of_colours = len(colour_counts)
-    print(colour_counts)
     distance = 1
     for colour_index in range(no_of_colours):
         distance += colour_counts[colour_index] * len(colours)
