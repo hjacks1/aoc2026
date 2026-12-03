@@ -30,10 +30,11 @@ def _part_2_solution(instruction):
     while colour_counts and colour_counts[-1] == 0:
         del colour_counts[-1]
     no_of_colours = len(colour_counts)
-    distance = 1
+    distance = 0
     for colour_index in range(no_of_colours):
         distance += colour_counts[colour_index] * len(colours)
         distance -= 1
+    distance += 1
     print(distance)
 
 if __name__ == "__main__":
